@@ -8,6 +8,9 @@ compose_files: [compose.yaml]
 timeout: 120
 
 ---
-name: my-app
-working_dir: app
-compose_files: [compose.yaml]
+working_dir: apps/
+auto_discovery:
+  enabled: true
+  delete: true
+  remove_volumes: false
+  remove_images: false
