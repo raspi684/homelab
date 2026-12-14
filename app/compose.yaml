@@ -1,6 +1,8 @@
 services:
   app:
-    image: mendhak/http-https-echo
+#    image: mendhak/http-https-echo
+    image: hashicorp/http-echo
     restart: unless-stopped
     ports:
-      - "8080:8080"
+      - "8080:5678"
+    replicas: 2
